@@ -4,7 +4,7 @@
 
 CLI tool for bulk-exporting search results from [Criminal IP](https://criminalip.io). Authenticates with email/password, requests a full server-side export, polls until ready, downloads the gzip NDJSON artifact, and saves clean JSONL. Single binary, single thread, zero dependencies beyond Go stdlib.
 
-No API key needed -- just an account on criminalip.io and a query.
+No API key needed - just a **free account** on criminalip.io and a query.
 
 ## Install
 
